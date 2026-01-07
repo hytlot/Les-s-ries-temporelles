@@ -1,0 +1,15 @@
+
+#ifndef GAUSSIANGENERATOR_H
+#define GAUSSIANGENERATOR_H
+
+#include "TimeSeriesGenerator.h"
+
+class GaussianGenerator : public TimeSeriesGenerator {
+    double mean;
+    double stddev;
+public:
+    GaussianGenerator(double m = 0.0, double s = 1.0, int seed = 0);
+    std::vector<double> generateTimeSeries(int n) override;
+};
+
+#endif
